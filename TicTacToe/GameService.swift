@@ -13,7 +13,7 @@ class GameService: ObservableObject {
     
     enum GamePiece: String {
         case X = "X"
-        case O = "O"
+        case O = "oscj"
     }
     
     struct Player {
